@@ -1,0 +1,140 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-weight: bold;
+}
+body{
+    background-image: url(https://www.nippon.com/ar/ncommon/contents/images/2555575/2555575_org.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    flex-basis: 25%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: larger;
+    border-radius: 5%;
+}.img-box{
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 100%;
+    position: absolute;
+    transform: translate(0,-50%);
+    border: 5px white solid;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+header{
+    margin-top:100px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0%;
+}
+main{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.about{
+    margin-top: 20px;
+}
+.center-text{
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+}
+ul{
+    margin-top: 10px;
+    list-style:none;
+}
+ul li::before{
+  content: '✔';
+  color: rgb(1, 249, 1);
+  margin-right: 8px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+.github img {
+  width: 50px;
+  height: 50px;
+}
+.github img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.2s;
+}
+.github img:hover {
+  transform: scale(1.1); /* تكبر شويه على hover */
+}
+.linkedin img {
+  width: 50px;
+  height: 50px;
+}
+.linkedin img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.2s;
+}
+.linkedin img:hover {
+  transform: scale(1.1); /* تكبر شويه على hover */
+}
+.email img {
+  width: 50px;
+  height: 50px;
+}
+.email img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.2s;
+}
+.email img:hover {
+  transform: scale(1.1); /* تكبر شويه على hover */
+}
+.social img {
+  width: 50px;
+  height: 50px;
+}
+.social img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.2s;
+}
+.social img:hover {
+  transform: scale(1.1); /* تكبر شويه على hover */
+}
+
+@media(max-width:600px){
+  .img-box{width: 150px;
+    height: 150px;
+    overflow: hidden;}
+  h1{font-size: 27px;
+  margin-top: 10px;}
+  .about{font-size: 20px;}
+  .track{font-size: 15px;}
+  ul{
+    margin-top: 10px;
+    list-style:none;
+    margin-left: 25px;
+}
+ul li::before{
+  content: '✔';
+  color: rgb(1, 249, 1);
+  margin-right: 8px;}
+}
